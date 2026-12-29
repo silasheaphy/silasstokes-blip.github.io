@@ -16,9 +16,8 @@ assets/js/game.js       Project pages: screenshot zoom, keeps header footage pla
 assets/js/site.js       Hover previews, lightbox, YouTube embeds, copy button, launch countdown
 assets/js/critters-sim.js   The Critters and You simulation, ported from the GameMaker source
 assets/js/critters-hero.js  Runs the sim live behind the title on the Critters page
-assets/js/critters-view.js  Older, fuller sim display (legend, graph, spear). No page uses it now
 assets/fonts/           Funnel Display, Funnel Sans, Martian Mono, UnifrakturMaguntia (SIL Open Font License)
-media/<project>/        capsule.png/.jpg (460x215 shape, home page), logo.webp, poster.webp or backdrop.webp, shot-NN.webp (+ -sm), loop.webm/.mp4, thumb.webp
+media/<project>/        capsule.png/.jpg (460x215 shape, home page), logo.webp, poster.webp or backdrop.webp, shot-NN.webp (+ -sm)
 beachCar.html, beachCarOG.html, beachCar/, html5game/   The playable Beach Car builds (unchanged)
 ```
 
@@ -36,7 +35,7 @@ beachCar.html, beachCarOG.html, beachCar/, html5game/   The playable Beach Car b
 
 ## Video
 
-Project headers use one `header.mp4` (H.264, about 1600px wide) and a `header.jpg` poster of its first frame. The older `loop.*` files are only used by the hidden pages, if at all.
+Project headers use one `header.mp4` (H.264, about 1600px wide) and a `header.jpg` poster of its first frame.
 
 Nitrojet and “Safe Travels!” are pixel art, so it is saved at exactly 2x the game's pixels (480 wide, 199 rows after the wide crop, which also hides a boss health bar) and scaled up with `image-rendering: pixelated` (the `pixel` class). Never resize pixel footage by a fraction; that is what blurs it.
 
