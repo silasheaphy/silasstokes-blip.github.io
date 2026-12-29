@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Silas Heaphy</title>
-<meta name="description" content="Hi, I&#x27;m Silas Heaphy, a game designer, developer, and current Yale computer science student.">
-<meta name="theme-color" content="#0b0f0e">
+<meta name="description" content="Silas Heaphy is a game developer and computer science student at Yale.">
+<meta name="theme-color" content="#000000">
 <link rel="canonical" href="https://silasheaphy.dev/">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon.ico" sizes="32x32">
@@ -13,216 +13,133 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Silas Heaphy">
 <meta property="og:title" content="Silas Heaphy">
-<meta property="og:description" content="Hi, I&#x27;m Silas Heaphy, a game designer, developer, and current Yale computer science student.">
+<meta property="og:description" content="Silas Heaphy is a game developer and computer science student at Yale.">
 <meta property="og:url" content="https://silasheaphy.dev/">
 <meta property="og:image" content="https://silasheaphy.dev/media/site/og.png">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="preload" href="assets/fonts/funnel-display-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="assets/fonts/funnel-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/css/site.css">
+<link rel="stylesheet" href="assets/css/simple.css">
 </head>
-<body style="--project: #5dcaa5">
-<a class="skip" href="#main">Skip to content</a>
-<header class="nav">
-  <div class="wrap">
-    <a class="wordmark" href="index.html"><span class="cell" aria-hidden="true"></span>Silas Heaphy</a>
-    <nav aria-label="Primary">
-      <ul>
-        <li><a class="link" href="index.html#work">Work</a></li>
-        <li><a class="link" href="about.html">About</a></li>
-        <li><a class="link" href="#contact">Contact</a></li>
-      </ul>
-    </nav>
-  </div>
-</header>
-<main id="main">
-  <section class="hero">
-    <div class="wrap hero-grid">
-      <div class="hero-copy">
-        <div class="hero-id">
-          <img class="headshot" src="media/site/headshot-sm.webp" srcset="media/site/headshot-sm.webp 420w, media/site/headshot.webp 900w" sizes="148px" alt="Silas Heaphy" width="420" height="420">
-          <div>
-            <h1>Silas Heaphy</h1>
-            <p class="role">Game Designer &amp; Developer, Yale CS &rsquo;29</p>
-          </div>
-        </div>
-        <p class="lede">Hi, I'm Silas Heaphy, a game designer, developer, and current Yale computer science student. I've been making video games since I was a kid, inspired by indie and narrative games, and I've shipped two titles on Steam (Nitrojet, 2023; The Fog, 2019). I love pushing how novel approaches to gameplay systems and mechanical design can shape exploration and narrative, bringing together rigorous engineering and distinctive creative voice.</p>
-        <ul class="hero-skills" aria-label="Skills"><li class="pill">Game Design</li><li class="pill">Gameplay Programming</li><li class="pill">Unity</li><li class="pill">GameMaker</li></ul>
-        <div class="btn-row">
-          <a class="btn primary" href="#work">See the work</a>
-          <a class="btn" href="about.html">About me</a>
-        </div>
-      </div>
-      <div class="hero-sim">
-    <div class="viewport" data-critters data-speed="2" data-warmup="1800">
-      <div class="vp-bar">
-        <div class="vp-title"><span class="vp-dot" aria-hidden="true"></span><strong>Critters and You, live</strong><span class="num" data-clock>0:00</span></div>
-        <div class="vp-controls">
-          <button class="vp-btn" type="button" data-act="pause" aria-pressed="false">Pause</button>
-          <button class="vp-btn optional" type="button" data-act="speed" data-gs="4" aria-pressed="false">Normal</button>
-          <button class="vp-btn optional" type="button" data-act="speed" data-gs="2" aria-pressed="true">Fast</button>
-          <button class="vp-btn" type="button" data-act="reset">Restart</button>
-        </div>
-      </div>
-      <div class="vp-stage">
-        <img src="media/critters/still.webp" alt="A frame of the Critters and You ecosystem: one colored square per animal on a field of grass." width="1280" height="720">
-        <div class="vp-toast" role="status" aria-live="polite"></div>
-      </div>
-      <div class="vp-inspector">
-        <ul class="vp-legend" aria-label="Population">
-          <li data-sp="0"><span class="sw" style="background:#ffffff"></span>Rabbits<span class="count">50</span></li>
-          <li data-sp="4"><span class="sw" style="background:#00ffff"></span>Mice<span class="count">40</span></li>
-          <li data-sp="2"><span class="sw" style="background:#ff00ff"></span>Elk<span class="count">7</span></li>
-          <li data-sp="1"><span class="sw" style="background:#ff8228"></span>Coyotes<span class="count">4</span></li>
-          <li data-sp="5"><span class="sw" style="background:#0000ff"></span>Ferrets<span class="count">4</span></li>
-          <li data-sp="3"><span class="sw" style="background:#ff0000"></span>Wolves<span class="count">1</span></li>
-        </ul>
-        <div class="vp-graph-wrap">
-          <canvas class="vp-graph" aria-hidden="true"></canvas>
-          <div class="vp-meta"><span>Populations over time</span><span>Spear: <span class="num" data-hunt>0 kills, $0</span></span></div>
-        </div>
-      </div>
+<body>
+<main>
+  <header class="intro">
+    <img src="media/site/headshot-sm.webp" alt="Silas Heaphy" width="420" height="420">
+    <div>
+      <h1>Silas Heaphy</h1>
+      <p class="headline">Yale CS ’29 | Game + Software Developer and Project Lead</p>
+      <p>I’ve released two games on Steam, Nitrojet and The Fog. I’m currently leading a team of about 25 making Tapestrague, a puzzle game set inside a medieval tapestry, out April 2027. I grew up in Minturn, Colorado.</p>
+      <p><a href="mailto:silas.heaphy@yale.edu">silas.heaphy@yale.edu</a></p>
     </div>
-    <p class="vp-caption"><a href="work/critters.html">Critters and You</a>’s ecosystem, running live from a JavaScript port of the game’s GameMaker code. Hold the mouse button on the map to spear critters.</p>
+  </header>
+  <nav class="links" aria-label="Profiles">
+    <a href="https://github.com/silasheaphy" target="_blank" rel="noopener">GitHub</a>
+    <a href="https://www.linkedin.com/in/silasheaphy/" target="_blank" rel="noopener">LinkedIn</a>
+    <a href="silas-heaphy-resume.pdf" target="_blank" rel="noopener">Resume</a>
+  </nav>
+
+  <section class="featured" id="work" aria-label="Main projects">
+    <article class="project" style="--c: #d4a843">
+      <a class="capsule" href="work/tapestrague.html" tabindex="-1" aria-hidden="true"><img src="media/tapestrague/capsule.jpg" alt="" width="460" height="215"></a>
+      <div>
+        <h3><a href="work/tapestrague.html">Tapestrague</a></h3>
+        <p class="year">2026–2027</p>
+        <p>A puzzle side-scroller set inside a medieval tapestry that is being eaten by mold. I lead a team of about 25 at Amoriem Labs, Yale’s game development club.</p>
       </div>
-    </div>
+    </article>
+    <article class="project" style="--c: #43eb56">
+      <a class="capsule" href="work/nitrojet.html" tabindex="-1" aria-hidden="true"><img src="media/nitrojet/capsule.png" alt="" width="460" height="215"></a>
+      <div>
+        <h3><a href="work/nitrojet.html">Nitrojet</a></h3>
+        <p class="year">2020–2023</p>
+        <p>A Metroidvania where everything is destructible, on maps of over five million blocks. I made it solo over three years and released it on Steam.</p>
+      </div>
+    </article>
+    <article class="project" style="--c: #ff5a52">
+      <a class="capsule" href="work/safe-travels.html" tabindex="-1" aria-hidden="true"><img src="media/safe-travels/capsule.png" alt="" width="460" height="215"></a>
+      <div>
+        <h3><a href="work/safe-travels.html">“Safe Travels!”</a></h3>
+        <p class="year">2024</p>
+        <p>A 3D horror game about night driving, the Mothman, and growing up.</p>
+      </div>
+    </article>
+    <article class="project" style="--c: #8fc3d9">
+      <a class="capsule" href="work/27-photos.html" tabindex="-1" aria-hidden="true"><img src="media/27-photos/capsule.png" alt="" width="460" height="215"></a>
+      <div>
+        <h3><a href="work/27-photos.html">27 Photos</a></h3>
+        <p class="year">2025–2026</p>
+        <p>A photo-taking walking simulator and puzzle game. I was a designer on a team of 28.</p>
+      </div>
+    </article>
+    <article class="project" style="--c: #6cc46a">
+      <a class="capsule" href="work/critters.html" tabindex="-1" aria-hidden="true"><img src="media/critters/capsule.png" alt="" width="460" height="215"></a>
+      <div>
+        <h3><a href="work/critters.html">Critters and You</a></h3>
+        <p class="year">2026</p>
+        <p>A simulated food chain that stays balanced on its own, until you start hunting it for profit.</p>
+      </div>
+    </article>
   </section>
 
-  <section class="section" id="work" aria-labelledby="work-h">
-    <div class="wrap">
-      <div class="section-head">
-        <h2 id="work-h">Featured Work</h2>
+  <section class="other">
+    <h2>Other projects</h2>
+    <article class="project" style="--c: #c48be0">
+      <a class="capsule" href="work/beach-car.html" tabindex="-1" aria-hidden="true"><img src="media/beach-car/capsule.jpg" alt="" width="460" height="215" loading="lazy"></a>
+      <div>
+        <h3><a href="work/beach-car.html">Beach Car Game</a></h3>
+        <p class="year">2026</p>
+        <p>A road-trip text adventure about SoCal surfers fleeing a motorcycle gang.</p>
       </div>
-      <div class="featured">
-      <a class="tile" href="work/tapestrague.html" style="--project:#d4a843">
-        <div class="tile-media tapestry">
-          <img class="bg" src="media/tapestrague/backdrop.webp" alt="" loading="lazy">
-          <p class="logo-text" aria-hidden="true">Tapestrague</p>
-        </div>
-        <div class="tile-head"><h3>Tapestrague</h3><span class="year num">2026–27</span></div>
-        <p>Leading a 25-person team at Amoriem Labs on a 2D puzzle side-scroller set inside a medieval tapestry being eaten by mold.</p>
-        <div class="tags"><span class="pill">WIP</span><span class="pill">Project Lead</span><span class="pill">Puzzle</span></div>
-      </a>
-      <a class="tile" href="work/nitrojet.html" style="--project:#43eb56">
-        <div class="tile-media" data-video="media/nitrojet/loop-sm">
-          <img class="bg" src="media/nitrojet/poster.webp" alt="" loading="lazy">
-          <img class="logo" src="media/nitrojet/logo.webp" alt="" width="639" height="117" loading="lazy">
-        </div>
-        <div class="tile-head"><h3>Nitrojet</h3><span class="year num">2023</span></div>
-        <p>An expansive and chaotic Metroidvania where everything is destructible. Features interconnected map progression and unique combat &amp; movement design.</p>
-        <div class="tags"><span class="pill">Metroidvania</span><span class="pill">Sandbox</span><span class="pill">Solo</span></div>
-      </a>
-      <a class="tile" href="work/critters.html" style="--project:#6cc46a">
-        <div class="tile-media">
-          <img class="bg" src="media/critters/still.webp" alt="" loading="lazy">
-          <img class="logo" src="media/critters/logo.webp" alt="" width="738" height="96" loading="lazy">
-        </div>
-        <div class="tile-head"><h3>Critters and You</h3><span class="year num">2026</span></div>
-        <p>A fully-simulated, finely-balanced ecosystem, at risk of collapse for the profit of a single survivalist.</p>
-        <div class="tags"><span class="pill">Simulation</span><span class="pill">Survival</span></div>
-      </a>
+    </article>
+    <article class="project" style="--c: #ff4fd8">
+      <a class="capsule" href="work/pop-off.html" tabindex="-1" aria-hidden="true"><img src="media/pop-off/capsule.jpg" alt="" width="460" height="215" loading="lazy"></a>
+      <div>
+        <h3><a href="work/pop-off.html">Pop-Off!</a></h3>
+        <p class="year">2026</p>
+        <p>A pop-star boss rush that crosses Guitar Hero with a turn-based RPG, made for Girly Pop Game Jam.</p>
       </div>
-    </div>
-  </section>
-
-  <section class="section" aria-labelledby="more-h">
-    <div class="wrap">
-      <div class="section-head">
-        <h2 id="more-h">Other Projects</h2>
+    </article>
+    <article class="project" style="--c: #8b97ff">
+      <a class="capsule" href="work/byop.html" tabindex="-1" aria-hidden="true"><img src="media/byop/capsule.png" alt="" width="460" height="215" loading="lazy"></a>
+      <div>
+        <h3><a href="work/byop.html">Build Your Own Platformer</a></h3>
+        <p class="year">2025</p>
+        <p>A Java tool for building your own platformer character and levels.</p>
       </div>
-      <div class="index">
-      <a class="index-row" href="work/safe-travels.html" style="--project:#e2332f">
-        <span class="yr num">Demo</span>
-        <span class="name">“Safe Travels!”</span>
-        <span class="what">A horror game about night driving, moth man, and growing up. Built on procedural animation, enemy AI, and a spiritual fusion between 1st person driving and FNAF security mechanics.</span>
-        <span class="kind">Horror, Proc. Anim, Solo</span>
-        <img class="thumb" src="media/safe-travels/thumb.webp" alt="" loading="lazy" width="320" height="180">
-      </a>
-      <a class="index-row" href="work/27-photos.html" style="--project:#8fc3d9">
-        <span class="yr num">2025–26</span>
-        <span class="name">27 Photos</span>
-        <span class="what">A photo-taking walking simulator and puzzle game. Role as designer gave me documented experience in mechanical, level, and puzzle design alongside team coordination.</span>
-        <span class="kind">Puzzle, Level Design, Documentation</span>
-        <img class="thumb" src="media/27-photos/thumb.webp" alt="" loading="lazy" width="320" height="180">
-      </a>
-      <a class="index-row" href="work/beach-car.html" style="--project:#c48be0">
-        <span class="yr num">2026</span>
-        <span class="name">Beach Car Game</span>
-        <span class="what">Thoroughly documented design process, road-trip text adventure about a group of SoCal surfer boys fleeing a motorgang.</span>
-        <span class="kind">Text Adventure, Documentation</span>
-        <img class="thumb" src="media/beach-car/thumb.webp" alt="" loading="lazy" width="320" height="180">
-      </a>
-      <a class="index-row" href="work/pop-off.html" style="--project:#ff4fd8">
-        <span class="yr num">2025–26</span>
-        <span class="name">Pop-Off!</span>
-        <span class="what">Pop-star boss rush where Guitar Hero meets turn-based RPG, developed for Girly Pop Game Jam.</span>
-        <span class="kind">Rhythm, Turn-based Combat</span>
-        <img class="thumb" src="media/pop-off/thumb.webp" alt="" loading="lazy" width="320" height="180">
-      </a>
-      <a class="index-row" href="work/byop.html" style="--project:#8b97ff">
-        <span class="yr num"></span>
-        <span class="name">Build Your Own Platformer</span>
-        <span class="what">Pick-up-and-play development tool that lets players build their own RPG player character and levels.</span>
-        <span class="kind">Game Builder, Java</span>
-        <img class="thumb" src="media/byop/thumb.webp" alt="" loading="lazy" width="320" height="180">
-      </a>
-      <a class="index-row" href="work/gravitation.html" style="--project:#5dcaa5">
-        <span class="yr num">2025</span>
-        <span class="name">Gravitation</span>
-        <span class="what">Newtonian arcade game about weaving through the chaos of colliding astral bodies.</span>
-        <span class="kind">Arcade, Physics</span>
-        <img class="thumb" src="media/gravitation/thumb.webp" alt="" loading="lazy" width="320" height="180">
-      </a>
-      <a class="index-row" href="work/dice-bowling.html" style="--project:#ff9a3c">
-        <span class="yr num">2022</span>
-        <span class="name">Dice Bowling</span>
-        <span class="what">Arcade game where each roll of the dice (roll of yourself) is the difference between triumph and failure.</span>
-        <span class="kind">Arcade</span>
-        <img class="thumb" src="media/dice-bowling/thumb.webp" alt="" loading="lazy" width="320" height="180">
-      </a>
-      <a class="index-row" href="work/its-about-slime.html" style="--project:#a77bf3">
-        <span class="yr num">2020</span>
-        <span class="name">It’s About Slime</span>
-        <span class="what">A lone milkman fights off hoards of slimes. Eight character builds and local multiplayer.</span>
-        <span class="kind">Arcade</span>
-        <img class="thumb" src="media/its-about-slime/thumb.webp" alt="" loading="lazy" width="320" height="180">
-      </a>
-      <a class="index-row" href="work/the-fog.html" style="--project:#9a86c8">
-        <span class="yr num">2019</span>
-        <span class="name">The Fog</span>
-        <span class="what">Collect lantern in a desperate attempt to survive the fog. Explore an abandoned world in this atmospheric platformer.</span>
-        <span class="kind">Platformer</span>
-        <img class="thumb" src="media/the-fog/thumb.webp" alt="" loading="lazy" width="320" height="180">
-      </a>
+    </article>
+    <article class="project" style="--c: #5dcaa5">
+      <a class="capsule" href="work/gravitation.html" tabindex="-1" aria-hidden="true"><img src="media/gravitation/capsule.png" alt="" width="460" height="215" loading="lazy"></a>
+      <div>
+        <h3><a href="work/gravitation.html">Gravitation</a></h3>
+        <p class="year">2025</p>
+        <p>An arcade game about weaving through colliding planets under Newtonian gravity.</p>
       </div>
-    </div>
+    </article>
+    <!-- Hidden for now
+    <article class="project" style="--c: #ff9a3c">
+      <a class="capsule" href="work/dice-bowling.html" tabindex="-1" aria-hidden="true"><img src="media/dice-bowling/capsule.png" alt="" width="460" height="215" loading="lazy"></a>
+      <div>
+        <h3><a href="work/dice-bowling.html">Dice Bowling</a></h3>
+        <p class="year">2022</p>
+        <p>An arcade game where you bowl with dice, and you are the dice.</p>
+      </div>
+    </article>
+    <article class="project" style="--c: #a77bf3">
+      <a class="capsule" href="work/its-about-slime.html" tabindex="-1" aria-hidden="true"><img src="media/its-about-slime/capsule.png" alt="" width="460" height="215" loading="lazy"></a>
+      <div>
+        <h3><a href="work/its-about-slime.html">It’s About Slime</a></h3>
+        <p class="year">2020</p>
+        <p>A lone milkman fights off hordes of slimes. Eight character builds and local multiplayer.</p>
+      </div>
+    </article>
+    -->
+    <article class="project" style="--c: #9a86c8">
+      <a class="capsule" href="work/the-fog.html" tabindex="-1" aria-hidden="true"><img src="media/the-fog/capsule.jpg" alt="" width="460" height="215" loading="lazy"></a>
+      <div>
+        <h3><a href="work/the-fog.html">The Fog</a></h3>
+        <p class="year">2018–2019</p>
+        <p>An atmospheric platformer about collecting lanterns to survive the fog. My first Steam release.</p>
+      </div>
+    </article>
   </section>
 </main>
-<footer class="footer" id="contact">
-  <div class="wrap">
-    <div class="footer-top">
-      <div>
-        <h2>Get in Touch</h2>
-        <p class="sub">Open to internship opportunities, collaboration, and conversation.</p>
-        <div class="email">
-          <a class="addr" href="mailto:silas.heaphy@yale.edu">silas.heaphy@yale.edu</a>
-          <button class="btn" type="button" data-copy="silas.heaphy@yale.edu">Copy address</button>
-        </div>
-      </div>
-      <ul class="socials">
-        <li><a href="https://github.com/silasstokes-blip" target="_blank" rel="noopener">GitHub</a></li>
-        <li><a href="https://www.linkedin.com/in/silas-heaphy-a3a385259/" target="_blank" rel="noopener">LinkedIn</a></li>
-        <li><a href="https://ice-fruit-games.itch.io/" target="_blank" rel="noopener">itch.io</a></li>
-        <li><a href="https://store.steampowered.com/app/1563210/Nitrojet/" target="_blank" rel="noopener">Steam</a></li>
-      </ul>
-    </div>
-    <div class="footer-bottom">
-      <span>&copy; 2026 Silas Heaphy</span>
-    </div>
-  </div>
-</footer>
-<script src="assets/js/site.js" defer></script>
-<script src="assets/js/critters-sim.js" defer></script>
-<script src="assets/js/critters-view.js" defer></script>
 </body>
 </html>

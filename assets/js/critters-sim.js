@@ -2,7 +2,7 @@
   Critters and You: simulation core
   ---------------------------------
   A JavaScript port of the ecosystem simulation from Critters and You
-  (GameMaker, 2026). Source: github.com/silasstokes-blip/Critters
+  (GameMaker, 2026). Source: github.com/silasheaphy/Critters
     scripts/simulate_creatures, scripts/simulate_grass_growth,
     scripts/create_creature, objects/obj_game (Create + Step)
 

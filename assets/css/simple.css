@@ -1,0 +1,100 @@
+/* The whole site, except the two hidden project pages (Dice Bowling, It's About Slime), which still use site.css. */
+:root {
+  color-scheme: dark;
+  --bg: #000;
+  --fg: #ececec;
+  --fg-2: #a3a3a3;
+  --link: #4d90fe;
+}
+* { box-sizing: border-box; }
+::selection { background: var(--c, var(--link)); color: #04140f; } /* selected text takes the project color */
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--fg);
+  font: 1rem/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  -webkit-text-size-adjust: 100%;
+}
+/* 25% of the screen on each side, capped on big monitors, small margins on phones */
+main {
+  width: max(50vw, min(640px, 100% - 2.5rem));
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 4rem 0 5rem;
+  transform: translate(0); /* keeps Safari's text highlight on the text instead of filling the margins */
+}
+h1, h2, h3, p { margin: 0; }
+h1 { font-size: 1.75rem; line-height: 1.2; }
+h2 { font-size: 1.25rem; margin: 3rem 0 1.25rem; }
+h3 { font-size: 1.125rem; line-height: 1.3; }
+img { display: block; max-width: 100%; }
+a { color: var(--link); text-underline-offset: .2em; }
+a:hover { text-decoration-thickness: 2px; }
+
+.intro { display: grid; grid-template-columns: 180px minmax(0, 1fr); gap: 1.75rem; align-items: start; }
+.intro img { width: 100%; height: auto; border: 3px solid #fff; }
+.intro p { margin-top: .75rem; }
+.intro .headline { margin-top: .15rem; color: var(--fg-2); }
+.links { display: flex; gap: 2rem; margin-top: 1.75rem; }
+
+.featured { margin-top: 3rem; }
+.project { display: grid; grid-template-columns: 240px minmax(0, 1fr); gap: 1.5rem; align-items: start; }
+.project + .project { margin-top: 1.75rem; }
+.project h3 a { color: var(--c); }
+.project .year { color: var(--fg-2); font-size: .9375rem; }
+.project p + p { margin-top: .35rem; }
+.other .project { grid-template-columns: 160px minmax(0, 1fr); gap: 1.25rem; }
+.other .project h3 { font-size: 1rem; }
+.other .project p { font-size: .9375rem; }
+.other .project p + p { margin-top: .15rem; }
+
+/* Capsules are 460x215, the Steam size. The border sits outside the art so nothing is cropped. */
+.capsule img { box-sizing: content-box; width: calc(100% - 6px); height: auto; aspect-ratio: 460 / 215; border: 3px solid var(--c); }
+
+/* Project pages */
+.hero { position: relative; }
+.hero > img, .hero video, .hero canvas { display: block; width: 100%; height: auto; }
+.hero h1 { position: absolute; top: var(--y, 50%); left: var(--x, 50%); width: var(--w, 92%); transform: translate(-50%, var(--shift, -50%)); } /* --shift centers the letters when a logo has a tail, like the J */
+.hero h1 img { width: 100%; height: auto; }
+.hero h1.art { position: static; width: 100%; transform: none; } /* title is part of the picture */
+.hero h1.shadow { filter: drop-shadow(0 2px 7px rgba(0, 0, 0, .55)); }
+.eco { background: #4d994c; }
+/* Footage saved at 2x its true pixels: scale it up with hard edges */
+.pixel { image-rendering: pixelated; }
+.game { padding-top: 2rem; }
+.game > p { margin-top: 1rem; }
+.game h2 { margin: 2.25rem 0 0; }
+.game h2 + p { margin-top: .5rem; }
+.game .extra { display: flex; flex-wrap: wrap; gap: .5rem 2rem; margin-top: 2rem; }
+.game .back { margin: 0 0 1.25rem; }
+.game .play { margin: 1.5rem 0 0; font-size: 1.25rem; font-weight: 700; }
+.game .facts { margin: .15rem 0 1rem; color: var(--fg-2); }
+.game a { color: var(--c); }
+.video { display: block; width: 100%; aspect-ratio: 16 / 9; margin: 1.75rem 0; border: 0; background: #111; }
+.shots { display: grid; grid-template-columns: 1fr 1fr; gap: .75rem; margin-top: 2rem; }
+.shots.one { grid-template-columns: 1fr; }
+.shots .wide { grid-column: 1 / -1; }
+.shots img { width: 100%; height: auto; }
+.shots:not(.one) img { aspect-ratio: var(--ar, 16 / 9); object-fit: cover; object-position: top; }
+.framed { outline: 2px solid #666; outline-offset: -2px; } /* for screenshots with a black background */
+.shots a { cursor: zoom-in; }
+.zoom, .zoom:focus, .zoom:focus-visible { outline: none; }
+.zoom { width: 100vw; height: 100vh; height: 100dvh; max-width: none; max-height: none; margin: 0; padding: 0; border: 0; background: rgba(0, 0, 0, .9); overflow: hidden; cursor: zoom-out; }
+.zoom[open] { display: grid; place-items: center; }
+.zoom::backdrop { background: none; }
+.zoom img { width: min(92vw, 60vh * var(--ratio)); height: auto; aspect-ratio: var(--ratio); }
+.more { display: flex; justify-content: space-between; gap: 1rem; margin-top: 3rem; }
+
+@media (max-width: 560px) {
+  main { padding-top: 2rem; }
+  .intro { grid-template-columns: minmax(0, 1fr); gap: 1.25rem; }
+  .intro img { width: 140px; }
+  .featured .project { grid-template-columns: minmax(0, 1fr); gap: .75rem; }
+  .featured .project + .project { margin-top: 2.25rem; }
+  .other .project { grid-template-columns: 112px minmax(0, 1fr); gap: 1rem; }
+}
+
+/* Player reviews (Nitrojet) */
+.reviews { margin: 1.5rem 0; padding-left: 1rem; border-left: 3px solid var(--c); }
+.reviews p { margin: 0 0 .5rem; font-style: italic; }
+.reviews footer { font-size: .9rem; }
